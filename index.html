@@ -4,22 +4,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TP08</title>
+    <link rel="stylesheet" href="style.css">
    
 </head>
 <body>
     <script src="ejercicios.js"></script>
     <script src="utils.js"></script>
 
-<button onclick="ej1()">Ejercicio1</button>
-<div id="opciones">
+    
+    <button onclick="mostrarLaEdadDelUsr()">Ejercicio 1 - Calculadora de Edad</button>
+    <input type="text" id="nombre" placeholder="Escribe tu nombre">
+    <input type="date" id="fechaDeNacimiento" placeholder="Escribe tu FechaDeNacimiento">
+    <p id="Resultado1"></p>
 
-
-</div>
-<p id="resultado"></p>
-
+    <button onclick="buscarFruta()">Ejercicio 2 - Buscar Fruta</button>
     <input type="text" id="Fruta" placeholder="Escribe el nombre de una fruta">
-    <button onclick="buscarFruta()">Buscar</button>
-    <p id="Resultado"></p>
+    <p id="Resultado2"></p>
+
+    <button onclick="compararDatos()">Ejercicio 3 - Comparar Datos</button>
+    <p id="Resultado3"></p>
+    
+    <button onclick="mostrarCiudad()">Ejercicio 4 - Ciudad</button>
+    <p id="Resultado4"></p>
+
+
+    <button onclick="dobleElementos()">Ejercicio 5 - Dobles</button>
+    <input type="text" id="numeros" placeholder="Escribe algunos numeros (pon una coma, entre cada numero)">
+    <p id="Resultado5"></p>
+
+ 
+    <button onclick="trianguloAsteriscos()">Ejercicio 6 - Triángulos</button>
+    <p id="Resultado6"></p>
+
+    <button onclick="mostrarNombresConA()">Ejercicio 7 - Nombres con A</button>
+    <p id="Resultado7"></p>
+
+    <button onclick="reemplazarPalabras()">Ejercicio 8 - Reemplazar palabras</button>
+    <input type="text" id="texto" placeholder="Ingresa la cadena de texto">
+    <input type="text" id="palabraBuscada" placeholder="Ingresa una palabra que deseas reemplazar">
+    <input type="text" id="palabraReemplazo" placeholder="Ingresa la Palabra de reemplazo">
+    <p id="Resultado8"></p>
+
+    <button onclick="cortarTexto()">Ejercicio 9 - Cortar Texto</button>
+    <input type="text" id="Texto" placeholder="Ingresa la cadena de texto">
+    <input type="number" id="numero" placeholder="Ingresa un numero">
+    <p id="Resultado9"></p>
+
+    <button onclick="separar()">Ejercicio 10 - Separador</button>
+    <input type="text" id="lista" placeholder="Ingresa una lista de elementos separados por coma">
+    <p id="Resultado10"></p>
+
+    <button onclick="calculadoraDeRecaudacion()">Ejercicio 11 - Recaudación</button>
+    <input type="text" id="pedidos" placeholder="Ingresa tu pedido en este formato: nombre:total">
+    <p id="Resultado11"></p>
  
 </body>
 </html>
